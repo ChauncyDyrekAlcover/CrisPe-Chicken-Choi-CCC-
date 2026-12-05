@@ -1,18 +1,15 @@
 public abstract class MenuItem{
    
-   private String choice;
    private int qty;
    
    
-   MenuItem(String choice, int qty){
-      this.choice= choice;
+   MenuItem(int qty){
+    
       this.qty= qty;
+      
    }
    
-   public String getChoice(){
-      return choice;
-   }
-   public int getQty(){
+     public int getQty(){
       return qty;
       
    }
